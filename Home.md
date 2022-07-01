@@ -1,4 +1,3 @@
 Welcome to the milk_the_day wiki!
 
-STEPS:
-1:
+[Feature List](./feature_list)
